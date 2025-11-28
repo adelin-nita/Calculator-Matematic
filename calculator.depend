@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1714503355 source:c:\users\adelin\desktop\calculator\main.cpp
+	<iostream>
+	<cmath>
+
+1728058749 source:c:\users\adelin\desktop\adelin\calculator\main.cpp
+	<iostream>
+	<cmath>
+
